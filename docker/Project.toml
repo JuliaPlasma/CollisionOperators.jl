@@ -16,9 +16,6 @@ Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"
 SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
 
-[sources]
-GeometricSolvers = {url = "https://github.com/JuliaGNI/GeometricSolvers.jl", rev = "96b25402d93a331cf3854a7d979c82eadeeb03de"}
-
 [compat]
 CUDA = "6.5.1"
 CairoMakie = "0.15.12"

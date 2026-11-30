@@ -6,7 +6,6 @@ Mantis = "45fd81cf-4570-4cb4-b51d-06adeaefc15d"
 
 [sources]
 CollisionOperators = {path = ".."}
-GeometricSolvers = {url = "https://github.com/JuliaGNI/GeometricSolvers.jl", rev = "96b25402d93a331cf3854a7d979c82eadeeb03de"}
 
 [compat]
 Documenter = "1.17.0"
