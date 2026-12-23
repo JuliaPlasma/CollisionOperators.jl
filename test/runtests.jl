@@ -4,6 +4,7 @@ const GROUPS = isempty(ARGS) ? ["core", "slow"] : ARGS
 
 if "core" in GROUPS
     @safetestset "Aqua" include("quality/aqua.jl")
+    @safetestset "ExplicitImports" include("quality/explicit_imports.jl")
     # io.jl needs only Parameters.jl, so its helpers run on every core pass.
     @safetestset "io.jl helpers" include("integration/io_helpers.jl")
     # newton_krylov.jl is generic over plain vectors, so it runs here too.

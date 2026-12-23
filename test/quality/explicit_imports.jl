@@ -1,0 +1,4 @@
+using CollisionOperators
+using ExplicitImports
+
+test_explicit_imports(CollisionOperators)
