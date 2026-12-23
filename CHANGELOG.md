@@ -13,6 +13,9 @@ This file was started on 2026-08-31. Nothing has been released yet — there are
 
 ### Changed
 
+- Add `test/quality/explicit_imports.jl` running
+  `ExplicitImports.test_explicit_imports(CollisionOperators)` in the `core` test group, with
+  `ExplicitImports = "1.15"` in `test/Project.toml`.
 - CI uploads coverage from the `Julia 1 - ubuntu-latest` job instead of `Julia min`, and a test
   job saves the Julia cache only when it succeeds.
 - **The Julia floor is 1.12** (`491cde3`). `[compat]` declares `julia = "1.12"`, so a caller on
